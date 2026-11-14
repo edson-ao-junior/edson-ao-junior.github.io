@@ -6,6 +6,20 @@
   type: journal
   language: en
 - authors: Cordeiro, André F. R.; OliveiraJr, Edson
+  title: "Controlled Experimentation and Quasi-Experimentation in Software Engineering Supported by Life Cycle Model and Data Management Plan"
+  venue: Brazilian Symposium on software Quality (SBQS) - Software Quality Thesis and Dissertation Contest (CTDQS)
+  year: 2026
+  doi: DOI
+  type: conference
+  language: en
+- authors: Grande, F. S.; Cordeiro, André F. R.; OliveiraJr, Edson
+  title: "Using Single- and Multi-Task Transformers for Classifying Controlled Experiment Protocols in Software Engineering: Initial Investigation"
+  venue: Brazilian Symposium on software Quality (SBQS) - Software Quality Scientific Initiation Contest (CTICQS)
+  year: 2026
+  doi: DOI
+  type: conference
+  language: en
+- authors: Cordeiro, André F. R.; OliveiraJr, Edson
   title: "Beyond the FOSTER Taxonomy: an Extended Review of Open Science-Related Practices, Evidence, and Reproducibility in Software Engineering"
   venue: SBC Computing Reviews
   year: 2026
