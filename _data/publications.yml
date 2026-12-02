@@ -6,6 +6,13 @@
   type: journal
   language: en
 - authors: Cordeiro, André F. R.; OliveiraJr, Edson
+  title: "Beyond the FOSTER Taxonomy: an Extended Review of Open Science-Related Practices, Evidence, and Reproducibility in Software Engineering"
+  venue: SBC Computing Reviews
+  year: 2026
+  doi: 10.5753/reviews.2026.7212
+  type: journal
+  language: en
+- authors: Cordeiro, André F. R.; OliveiraJr, Edson
   title: "Controlled Experimentation and Quasi-Experimentation in Software Engineering Supported by Life Cycle Model and Data Management Plan"
   venue: Brazilian Symposium on software Quality (SBQS) - Software Quality Thesis and Dissertation Contest (CTDQS)
   year: 2026
