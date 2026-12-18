@@ -1,3 +1,10 @@
+- authors: Oliveira, Alerson B.; Estevo, Cristiane A.; OliveiraJr, Edson
+  title: Towards Trustworthy LLM-Assisted Metadata Extraction for Empirical Software Engineering Research Artifacts
+  venue: International Workshop on Methodological Issues with Empirical Studies in Software Engineering (WSESE@ICSE)
+  year: 2027
+  doi: DOI
+  type: conference
+  language: en
 - authors: OliveiraJr, Edson; Ávila, Gustavo N.
   title: "From Procedural Traceability to Epistemic Integrity: Rethinking Methodological Foundations of AI-Supported Forensic Evidence"
   venue: Forensic Science Review
