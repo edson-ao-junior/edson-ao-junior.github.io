@@ -1,3 +1,10 @@
+- authors: OliveiraJr, Edson; Bertoglio, Daniel D.; Zorzo, Avelino F.
+  title: "Digital Forensic Tools for Data Retrieval from Locked Cell Phones: Review and Research Agenda"
+  venue: Journal of the Brazilian Computer Society (JBCS)
+  year: 2027
+  doi: DOI
+  type: journal
+  language: en
 - authors: Oliveira, Alerson B.; Estevo, Cristiane A.; OliveiraJr, Edson
   title: Towards Trustworthy LLM-Assisted Metadata Extraction for Empirical Software Engineering Research Artifacts
   venue: International Workshop on Methodological Issues with Empirical Studies in Software Engineering (WSESE@ICSE)
